@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PMGC &amp; Turk E-Spor Rehberi | Takim Basvurusu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p>Kadro ve Deneme Kaydi</p>
+      <h1>Takim Basvuru Formu</h1>
+    </div>
+    <nav aria-label="Ana Menu">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="kadro.html">Kadro ve Istatistikler</a></li>
+        <li><a href="mac-takvimi.html">Mac Takvimi</a></li>
+        <li><a href="basvuru.html"class="aktif">Takim Basvurusu</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="form-baslik">
+      <h2 id="form-baslik">Oyuncu ve Ekip Basvuru Formu</h2>
+      <p>
+        Deneme sureci veya teknik destek ekibi icin asagidaki bilgileri eksiksiz doldurun.
+      </p>
+
+      <form action="#" method="post">
+        <div>
+          <label for="ad-soyad">Ad Soyad</label>
+          <input type="text" id="ad-soyad" name="ad_soyad" placeholder="Ornek: Ahmet Yilmaz" required>
+        </div>
+
+        <div>
+          <label for="oyuncu-nick">Oyun Ici Kullanici Adi (IGN)</label>
+          <input type="text" id="oyuncu-nick" name="oyuncu_nick" placeholder="Ornek: TigrisAim" required>
+        </div>
+
+        <div>
+          <label for="eposta">E-posta Adresi</label>
+          <input type="email" id="eposta" name="eposta" placeholder="ornek@alanadi.com" required>
+        </div>
+
+        <div>
+          <label for="telefon">Telefon Numarasi</label>
+          <input type="tel" id="telefon" name="telefon" placeholder="05xx xxx xx xx" required>
+        </div>
+
+        <div>
+          <label for="dogum-tarihi">Dogum Tarihi</label>
+          <input type="date" id="dogum-tarihi" name="dogum_tarihi" required>
+        </div>
+
+        <div>
+          <label for="hedef-rol">Tercih Edilen Rol</label>
+          <select id="hedef-rol" name="hedef_rol" required>
+            <option value="">Rol seciniz</option>
+            <option value="igl">IGL / Kaptan</option>
+            <option value="fragger">Fragger</option>
+            <option value="destek">Destek / Scout</option>
+            <option value="analist">Analist / Koc</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend>Antrenman Musaitligi</legend>
+          <label>
+            <input type="radio" name="musaitlik" value="aksam" required>
+            Aksam (18:00 - 23:00)
+          </label>
+          <label>
+            <input type="radio" name="musaitlik" value="hafta-sonu">
+            Hafta Sonu Yogun
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Tercih Edilen Haritalar</legend>
+          <label>
+            <input type="checkbox" name="haritalar" value="erangel">
+            Erangel
+          </label>
+          <label>
+            <input type="checkbox" name="haritalar" value="miramar">
+            Miramar
+          </label>
+          <label>
+            <input type="checkbox" name="haritalar" value="sanhoek">
+            Sanhok
+          </label>
+        </fieldset>
+
+        <div>
+          <label for="notlar">Turnuva Gecmisi ve Ek Notlar</label>
+          <textarea id="notlar" name="notlar" rows="4" placeholder="Katildiginiz turnuvalar veya kisa notunuz..."></textarea>
+        </div>
+
+        <button type="submit">Basvuruyu Gonder</button>
+      </form>
+    </section>
+
+    <aside aria-labelledby="basvuru-kurallari-baslik">
+      <h2 id="basvuru-kurallari-baslik">Basvuru Oncesi Bilgilendirme</h2>
+      <ul>
+        <li>Tum alanlarin dogru ve guncel bicimde doldurulmasi onemlidir.</li>
+        <li>Deneme davetleri belirtilen iletisim kanallari uzerinden paylasilir.</li>
+        <li>Takim ici iletisim ve antrenman disiplini temel kosuldur.</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Ogrenci No: 247040092 - Muhammed Taha Sonmez | Basvuru Bolumu</p>
+  </footer>
+</body>
+</html>
